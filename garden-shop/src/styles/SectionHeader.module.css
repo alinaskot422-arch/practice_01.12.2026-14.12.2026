@@ -1,0 +1,36 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.link {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--grey);
+  font-size: 16px;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.link:hover {
+  border-color: var(--grey);
+  color: var(--dark);
+}
+
+.link:active {
+  background: var(--bg-grey);
+  border-color: var(--dark);
+  color: var(--dark);
+}
+
+

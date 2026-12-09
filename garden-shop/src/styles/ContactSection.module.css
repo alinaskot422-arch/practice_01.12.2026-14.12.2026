@@ -1,0 +1,54 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-bottom: 60px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 32px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px 28px;
+  border-radius: 12px;
+  background: var(--bg-grey);
+}
+
+.label {
+  color: var(--grey);
+  font-size: 18px;
+}
+
+.value {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+  font-size: 36px;
+}
+
+.socials a {
+  display: flex;
+  transition: color 0.2s;
+}
+
+.socials a:hover {
+  color: var(--green);
+}
+
+.map {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 12px;
+}

@@ -1,0 +1,98 @@
+.page {
+  padding-top: 56px;
+  margin-bottom: 80px;
+}
+
+.product {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: start;
+  gap: 40px;
+}
+
+.image {
+  width: 100%;
+  max-height: 560px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.price {
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.oldPrice {
+  color: var(--grey);
+  font-size: 40px;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--green);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.addButton {
+  flex: 1;
+}
+
+.descriptionTitle {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.clamped {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+}
+
+.more {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.more:hover {
+  text-decoration: underline;
+}
+

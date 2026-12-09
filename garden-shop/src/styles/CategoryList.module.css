@@ -1,0 +1,29 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  gap: 32px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 20px;
+  transition: color 0.2s;
+}
+
+.card:hover .name {
+  color: var(--green);
+}
+

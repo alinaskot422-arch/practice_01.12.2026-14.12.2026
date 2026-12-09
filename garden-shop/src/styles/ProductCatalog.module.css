@@ -1,0 +1,120 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 40px;
+  margin-bottom: 40px;
+}
+
+.group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.label {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--green);
+}
+
+.checkInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.checkBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #f5f5f5;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.checkBox svg {
+  opacity: 0;
+}
+
+.checkInput:checked + .checkBox {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.checkInput:checked + .checkBox svg {
+  opacity: 1;
+}
+
+.select {
+  position: relative;
+  width: 200px;
+}
+
+.selectButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.selectList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  padding: 8px 0;
+  border-radius: 0 0 6px 6px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.option,
+.optionSelected {
+  display: block;
+  width: 100%;
+  padding: 6px 12px;
+  border: 0;
+  background: none;
+  font-size: 14px;
+  text-align: left;
+}
+
+.option {
+  color: var(--grey);
+}
+
+.option:hover {
+  color: var(--green);
+}
+
+.optionSelected {
+  color: var(--dark);
+}

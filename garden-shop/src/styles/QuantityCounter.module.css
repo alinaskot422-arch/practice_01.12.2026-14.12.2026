@@ -1,0 +1,39 @@
+.counter {
+  display: inline-flex;
+  align-items: stretch;
+  height: 48px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  border: 0;
+  background: none;
+  color: var(--grey);
+  font-size: 18px;
+  transition: color 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  color: var(--green);
+}
+
+.button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  border-right: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  font-weight: 500;
+}

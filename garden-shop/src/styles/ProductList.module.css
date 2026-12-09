@@ -1,0 +1,16 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.list > li {
+  min-width: 0;
+}
+
+.empty {
+  padding: 40px 0;
+  color: var(--grey);
+  font-size: 18px;
+}
+

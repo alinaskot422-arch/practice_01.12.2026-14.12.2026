@@ -1,0 +1,13 @@
+.message,
+.error {
+  padding: 40px 0;
+  font-size: 18px;
+}
+
+.message {
+  color: var(--grey);
+}
+
+.error {
+  color: var(--error);
+}
